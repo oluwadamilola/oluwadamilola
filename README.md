@@ -4,7 +4,7 @@
 
 I'm passionate about using technology to solve real-world problems, improve business processes, and build smarter digital solutions.
 
-With a background in software development and hands-on experience in IT support, I'm exploring the intersection of software engineering, AI automation, and business transformation.
+With a background in software development and hands-on experience in IT Analyst, I'm exploring the intersection of software engineering, AI automation, and business transformation.
 
 ### 🚀 What I'm Working On
 
