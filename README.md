@@ -1,6 +1,6 @@
 # Hi, I'm Damilola Olukoju 👋
 
-### Software Developer | AI Automation & Digital Transformation Enthusiast
+### Software Developer |Power Platform and AI developer| AI Automation 
 
 I'm passionate about using technology to solve real-world problems, improve business processes, and build smarter digital solutions.
 
