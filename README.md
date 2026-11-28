@@ -8,7 +8,7 @@ With a background in software development and hands-on experience in IT Analyst,
 
 ### 🚀 What I'm Working On
 
-- 🤖 Learning and building with Microsoft Power Platform, Power Apps, and Power Automate.
+- 🤖 Learning and building with Microsoft Power Platform, Power Apps,Dataverse, AI builder and Power Automate.
 - 💻 Developing web applications using React, TypeScript, Node.js, and JavaScript.
 - ⚙️ Exploring AI-assisted development and workflow automation.
 - 📈 Building practical projects that demonstrate how technology can improve business operations.
